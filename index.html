@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: "Noto Sans", sans-serif;
+        }
+
+        .user_signin {
+            width: 100%;
+            height: auto;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            /* background-color: #708090; */
+        }
+        .user_signin_navbar {
+            width: 100%;
+            height: 60px;
+
+            /* flex */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            /* background-color: #9FE2BF; */
+        }
+
+        .user_signin_form {
+            width: 350px;
+            height: auto;
+            margin: 5px;
+            padding: 20px;
+            border-radius: 10px;
+
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #D6DAE1;
+        }
+
+        .submit_btn {
+            padding: 10px;
+            border: none;
+            border-radius: 20px;
+            background-color: #ffd500;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .user_signin_form {
+                width: 250px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="user_signin">
+        <div class="user_signin_navbar">
+            <img src="./assets/amazon logo.png" height="100%">
+        </div>
+        <div class="user_signin_form">
+            <p style="font-size: 1.3rem;">Sign in or create account</p>
+            <label for="input1" style="font-size: .9rem;">Enter mobile number or email</label>
+            <input class="input1" style="font-size: 1rem; padding: 5px; margin-bottom: 10px;" type="text">
+            <button class="submit_btn">Continue</button>
+            <p style="font-size: .8rem;">By continuing, you agree to Amazon's Conditions of Use and Privacy Notice.</p>
+        </div>
+    </div>
+</body>
+</html>
